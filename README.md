@@ -7,7 +7,7 @@ This repository contains my Python learning journey, including basic concepts, p
 📚 Topics Covered
 
 - How Python works and its Syntax
-
+- Variables and Data Types
 
 🎯 Objectives
 
