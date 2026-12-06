@@ -1,0 +1,3 @@
+print(7 // 2, -7 // 2)
+print(7 % 3, -7 % 3, 7 % -3)
+print(divmod(17, 5)) # return both quotient and remainder
