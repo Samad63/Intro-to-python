@@ -1,0 +1,5 @@
+name = input("Your name: ")
+age = int(input("Your age: "))
+height = float(input("Height (m): "))
+print(f"hi {name}! In 5 years you will be {age + 5}.")
+print(f"Height in cm: {height * 100:.0f}")
