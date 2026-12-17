@@ -9,6 +9,8 @@ This repository contains my Python learning journey, including basic concepts, p
 - How Python works and its Syntax
 - Variables and Data Types
 - Strings Formatting and Input/Output
+- Making Decisions: Conditional Statements
+
 🎯 Objectives
 
 - Understand Python programming fundamentals.
