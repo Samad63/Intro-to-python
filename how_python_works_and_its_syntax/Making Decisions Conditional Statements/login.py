@@ -1,5 +1,5 @@
 USERS = {"asha": "py@2026"}
-for user, pwd in [("asha", "py@2026"), ("asha", "1234"), ("ravi", "x")]:
+for user, pwd in [("Samad", "sd@2026"), ("Samad", "1234"), ("Arman", "x")]:
 
     if user in USERS:
 
