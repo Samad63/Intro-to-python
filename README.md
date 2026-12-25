@@ -10,7 +10,7 @@ This repository contains my Python learning journey, including basic concepts, p
 - Variables and Data Types
 - Strings Formatting and Input/Output
 - Making Decisions: Conditional Statements
-
+- While and for loops
 🎯 Objectives
 
 - Understand Python programming fundamentals.
