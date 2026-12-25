@@ -25,3 +25,8 @@ if b > big:
 if c > big:
     big = c
 print(big)
+
+# v3_builtin.py
+
+a, b, c = 13, 45, 25
+print(max(a, b, c))
