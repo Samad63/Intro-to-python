@@ -4,7 +4,7 @@ def is_armstrong(n):
     while m > 0:
         total += (m % 10) ** k
         m //= 10
-        return total == n
+    return total == n
 
 found = []
 for n in range(1, 10000):
