@@ -11,6 +11,7 @@ This repository contains my Python learning journey, including basic concepts, p
 - Strings Formatting and Input/Output
 - Making Decisions: Conditional Statements
 - While and for loops
+- Nested Loops, Functions & Problem Solving
 🎯 Objectives
 
 - Understand Python programming fundamentals.
